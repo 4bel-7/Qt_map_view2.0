@@ -1,0 +1,10 @@
+release/Digitizetool.o
+release/Geojump.o
+release/layermanager.o
+release/main.o
+release/mainwindow.o
+release/qrc_Resources.o
+release/moc_Digitizetool.o
+release/moc_Geojump.o
+release/moc_layermanager.o
+release/moc_mainwindow.o

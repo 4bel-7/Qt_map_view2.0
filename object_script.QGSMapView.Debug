@@ -1,0 +1,10 @@
+debug/Digitizetool.o
+debug/Geojump.o
+debug/layermanager.o
+debug/main.o
+debug/mainwindow.o
+debug/qrc_Resources.o
+debug/moc_Digitizetool.o
+debug/moc_Geojump.o
+debug/moc_layermanager.o
+debug/moc_mainwindow.o
